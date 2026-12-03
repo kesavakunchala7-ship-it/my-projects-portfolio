@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="k-gradient" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f321e8" />
+      <stop offset=".48" stop-color="#874bff" />
+      <stop offset="1" stop-color="#14c8ff" />
+    </linearGradient>
+    <filter id="k-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#03081e" />
+  <text
+    x="32"
+    y="48"
+    fill="url(#k-gradient)"
+    filter="url(#k-glow)"
+    font-family="Inter, Segoe UI, Arial, sans-serif"
+    font-size="48"
+    font-weight="900"
+    text-anchor="middle"
+  >K</text>
+</svg>
