@@ -326,6 +326,34 @@ export function ResumePage() {
           </p>
         </iframe>
       </section>
+      <section className="page-panel resume-preview-images" aria-label="Resume page previews">
+        {[1, 2].map((page) => {
+          const imagePath = `/assets/resume-preview/resume-page-${page}.png`
+          return (
+            <figure className="resume-preview-page" key={page}>
+              <a
+                className="resume-preview-image-link"
+                href={imagePath}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open resume page ${page} of 2 at full size`}
+              >
+                <img
+                  src={imagePath}
+                  alt={`Page ${page} of 2 of K. Chennakesava Reddy's resume`}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                Page {page} of 2 — {page === 1
+                  ? 'education, technical skills, certifications, and project overview'
+                  : 'project experience and professional profile'}
+              </figcaption>
+            </figure>
+          )
+        })}
+      </section>
       <p className="resume-fallback">
         If the embedded preview is unavailable, <a href={resumePath} target="_blank" rel="noopener noreferrer">open the PDF</a>
         {' '}or use the download button above.

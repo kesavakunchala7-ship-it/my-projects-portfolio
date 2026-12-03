@@ -466,6 +466,37 @@
   background: #fff;
 }
 
+.resume-preview-images {
+  display: none;
+}
+
+.resume-preview-page {
+  min-width: 0;
+  margin: 0;
+}
+
+.resume-preview-image-link {
+  display: block;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #fff;
+  line-height: 0;
+}
+
+.resume-preview-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.resume-preview-page figcaption {
+  margin-top: 8px;
+  color: #aeb9d8;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
 .resume-fallback {
   margin-top: 12px;
   color: #aeb9d8;
@@ -602,6 +633,16 @@
   .skills-category-grid,
   .certification-page-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .resume-preview {
+    display: none;
+  }
+
+  .page-panel.resume-preview-images {
+    display: grid;
+    gap: 14px;
+    padding: 10px;
   }
 }
 
